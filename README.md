@@ -39,7 +39,8 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 
 ## INPUT:
 
-<img width="740" height="604" alt="image" src="https://github.com/user-attachments/assets/78f34185-ff4e-4677-9a61-d460ba355011" />
+<img width="578" height="614" alt="image" src="https://github.com/user-attachments/assets/258e333e-2b0d-4002-a27a-7afbd9debb50" />
+
 
 
 ## OUTPUT:
